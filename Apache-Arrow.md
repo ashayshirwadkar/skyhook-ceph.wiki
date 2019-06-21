@@ -8,8 +8,10 @@
 
 [[images/table.png]]
 
-**Schemas** describe a logical collection of several pieces of data, each with a distinct name and type, and optional metadata.
+**Schema**  consists of a sequence of fields, which are metadata describing the columns. A schema by itself does not describe the physical structure of any particular set of data.
 
 **Columns** contains the actual data in the form of *Chunked Arrays*. Chunked Array is a data structure managing a list of primitive Arrow arrays logically as one large array.
 
 [[images/chunked_array.png]]
+
+**Array** is a sequence of values with known length all having the same type.
